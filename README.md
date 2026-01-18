@@ -1,7 +1,6 @@
 # 🎙️ Podcast Producer Crew
 **Powered by CrewAI + OpenAI**
 
-🌐 **[View Live Application](https://crewai-podcast-producer-crew.vercel.app)**
 
 > **Transform a simple episode brief into a fully structured podcast script. Four AI agents collaborate to write, fact-check, add humor, and polish your content—all in one seamless workflow.** ⚡
 
@@ -254,8 +253,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-
-[Live Demo](https://crewai-podcast-producer-crew.vercel.app) 
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
